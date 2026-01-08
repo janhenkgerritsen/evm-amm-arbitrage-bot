@@ -1,0 +1,6 @@
+.env
+.vscode/
+*.code-workspace
+dist/
+node_modules/
+rpc-config.json
